@@ -42,6 +42,9 @@ $moj-assets-path: "/supervision/workflow/assets/" !default;
     white-space: nowrap;
   }
 
+  .govuk-footer__crown {
+    margin-bottom: 5px;
+  }
 
   .moj-filter__tag::after {
     content: "";
